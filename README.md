@@ -4,6 +4,7 @@ About the Dataset
 RavenStack is a multi-table synthetic dataset that simulates a real-world SaaS subscription platform. It captures customer accounts, subscription lifecycles, product feature usage, customer support interactions, and churn events.
 
 The dataset is designed to support SQL analysis, BI dashboards, and data science workflows, enabling realistic churn analysis, retention modeling, and revenue impact studies in a SaaS context.
+
 📌 Dataset Details (Clean & Structured)
 
 Dataset Name: RavenStack – Synthetic SaaS Dataset (Multi-Table)
